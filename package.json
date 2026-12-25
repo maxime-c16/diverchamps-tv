@@ -1,0 +1,10 @@
+{
+  "name": "diverchamps-tv",
+  "version": "1.0.0",
+  "description": "Le plongeon sportif sur la télé, à la télécommande.",
+  "packageType": "mods",
+  "appName": "Diverchamps",
+  "websiteURL": "https://tv.diverchamps.pages.dev/",
+  "main": "main.js",
+  "keys": ["ChannelUp", "ChannelDown", "MediaPlayPause"]
+}
